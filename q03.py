@@ -1,0 +1,1 @@
+print("Line 1: Python is a high-level language.\nLine 2: It is easy to read and write.\nLine 3: It is widely used in software development.")
